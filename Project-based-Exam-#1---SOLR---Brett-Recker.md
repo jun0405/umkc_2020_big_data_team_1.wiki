@@ -2,7 +2,7 @@
 
 ### Uyen Dang
 
-**Project Link -**
+**Project Link - [Facebook Data Set](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/1.%20Facebook)**
 
 **Wiki Link -**
 
@@ -23,6 +23,24 @@
 **Wiki Link -** 
 
 # USE-CASE-4.) SOLR Seinfeld Dataset
+
+### Brett Recker
+
+### Technologies Used:
+
+* VirtualBox
+* Cloudera
+* SORL
+* Kaggle
+* GitHub
+
+### About SOLR:
+
+* Created by Yonik Seeley for CNET
+* Enterprise Search platform for Apache Lucene
+* Open Source
+* Highly reliable, scalable, fault tolerant
+* Support distributed Indexing (SolrCloud), Replication, and load balanced querying
 
 ## 1. Create a Solr Collection including our own Field Types:
 
@@ -159,3 +177,9 @@
 ### d. What challenges you faced during the development process.
 
 **The main issues I faced were defined the field types to the correct data type.  Once this was completed, I was able to easily query and review the episode data.**
+
+### Resources:
+
+* http://lucene.apache.org/solr
+* https://umkc.app.box.com/s/1jti66iilgt1xoawp4jzjvb4ks0k2p91
+* https://www.kaggle.com/thec03u5/seinfeld-chronicles/data
