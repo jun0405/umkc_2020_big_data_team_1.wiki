@@ -20,7 +20,7 @@
 
 **Project Link - [Hive Superhero Data Set](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/3.%20Hive)**
 
-**Wiki Link - [Hive Superhero Data Set](https://github.com/elizabeth-nastoff/Exam-Project-1) ** 
+**Wiki Link - [Hive Superhero Data Set](https://github.com/elizabeth-nastoff/Exam-Project-1)** 
 
 # USE-CASE-4.) SOLR Seinfeld Data Set
 
