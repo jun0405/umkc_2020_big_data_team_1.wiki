@@ -68,7 +68,7 @@
 
 ***
 
-## 2. Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, etc.).  Use your innovation to think out of box.  Implement at least 5 nested queries among the 10.
+## 2. Perform 10 intuitive questions in Data Set (e.g.: pattern recognition, topic discussion, most important terms, etc.).  Use your innovation to think out of box.  Implement at least 5 nested queries among the 10.
 
 **1. Season One episodes that were directed by Tom and written by Jerry:**
 
@@ -168,7 +168,7 @@
 
 ### c. Mention the portion of the project clearly which you have worked.
 
-**I completed the SOLR use case using the Seinfeld dataset:**
+**I completed the SOLR use case using the Seinfeld data set:**
 
 [Kaggle Seinfeld Data Set](https://www.kaggle.com/thec03u5/seinfeld-chronicles/data)
 
