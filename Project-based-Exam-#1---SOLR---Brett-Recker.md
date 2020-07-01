@@ -14,7 +14,7 @@
 
 **Wiki Link -**
 
-# USE-CASE-3.) Hive Superhero Dataset
+# USE-CASE-3.) Hive Superhero Data Set
 
 ### Elizabeth Nastoff
 
