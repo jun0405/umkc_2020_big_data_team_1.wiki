@@ -18,11 +18,11 @@
 
 ### Elizabeth Nastoff
 
-**Project Link - [Hive Superhero Dataset](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/3.%20Hive)**
+**Project Link - [Hive Superhero Data Set](https://github.com/jun0405/umkc_2020_big_data_team_1/tree/master/3.%20Hive)**
 
 **Wiki Link -** 
 
-# USE-CASE-4.) SOLR Seinfeld Dataset
+# USE-CASE-4.) SOLR Seinfeld Data Set
 
 ### Brett Recker
 
